@@ -1,0 +1,21 @@
+# Core RAG pipeline
+anthropic==0.102.0
+python-dotenv==1.2.2
+streamlit==1.57.0
+
+# LangChain
+langchain==1.2.16
+langchain-community==0.4.1
+langchain-core==1.3.2
+langchain-chroma==1.1.0
+langchain-huggingface==1.2.2
+langchain-text-splitters==1.1.2
+
+# Vector store & embeddings
+chromadb==1.5.8
+sentence-transformers==5.4.1
+
+# Document loaders
+pypdf==6.10.2
+beautifulsoup4==4.14.3
+youtube-transcript-api==1.2.4

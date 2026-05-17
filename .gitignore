@@ -1,0 +1,9 @@
+.venv/
+chroma_db/
+chroma_db_rag/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.example
+*.pyc
+.DS_Store
